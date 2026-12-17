@@ -1,0 +1,28 @@
+# Compiled Java Bytecode
+*.class
+Marvellous/
+
+# Package Archives
+*.jar
+*.war
+*.ear
+*.nar
+
+# Java Crash Logs
+hs_err_pid*
+replay_pid*
+
+# Build Outputs
+bin/
+build/
+out/
+target/
+
+# Editor / IDE / OS files
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+.DS_Store
